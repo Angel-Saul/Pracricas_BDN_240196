@@ -1,0 +1,47 @@
+LISTA DE ACTIVIDADES - Linea de Tiempo NEXT 2026
+Nombra cada foto con el ID de la actividad, por ejemplo:  m01.jpg
+Formatos: .jpg (recomendado), .png, .jpeg, .webp
+
+m01.jpg   [dia 23 - 09:00 - Conferencia]  De las Palabras a la Inteligencia Artificial: PLN en Español
+m02.jpg   [dia 23 - 10:00 - Conferencia]  Innovación digital con Inteligencia Artificial responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa
+m03.jpg   [dia 23 - 11:00 - Conferencia]  No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás
+m04.jpg   [dia 23 - 13:00 - Conferencia]  Hackeando Mentes: La ingeniería Social y su impacto en México
+m05.jpg   [dia 23 - 14:00 - Conferencia]  Ask Me Anything: Pregunta lo que quieras a un Ex-Googler y emprendedor en IA Responsable
+m06.jpg   [dia 23 - 15:00 - Conferencia]  IA en entornos de desarrollo reales
+m07.jpg   [dia 23 - 16:00 - Conferencia]  Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration
+m08.jpg   [dia 23 - 17:00 - Conferencia]  Análisis de datos para la toma de decisiones estratégicas
+t01.jpg   [dia 24 - 09:00 - Magistral]  Que nadie robe tu sonrisa
+t02.jpg   [dia 24 - 09:00 - Taller]  Construcciones de aplicaciones Web modernas con Django y MySQL
+t03.jpg   [dia 24 - 09:00 - Taller]  Uso de GitHub para control de versiones y manejo de código
+t04.jpg   [dia 24 - 09:00 - Taller]  Máster class de robótica con IA
+t05.jpg   [dia 24 - 09:00 - Taller]  Fundamentos de DFMA para la innovación
+t06.jpg   [dia 24 - 09:00 - Taller]  Inkscape - diseño Gráfico Vectorial
+t07.jpg   [dia 24 - 12:00 - Taller]  Anatomía de una idea: Un recorrido por el proceso creativo de la ilustración
+t08.jpg   [dia 24 - 13:00 - Taller]  Programar es lo fácil, lo difícil es entender qué quiere el cliente
+t09.jpg   [dia 24 - 13:00 - Taller]  Evitando el desvelo: Armando tu infraestructura segura y disponible
+t10.jpg   [dia 24 - 13:00 - Taller]  Error 500: tic, tac, $$
+t11.jpg   [dia 24 - 13:00 - Taller]  De Junior a Arquitecto de Software
+w01.jpg   [dia 25 - 09:00 - Conferencia]  Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales
+w02.jpg   [dia 25 - 09:50 - Conferencia]  Estado Actual de la Inteligencia Artificial
+w03.jpg   [dia 25 - 10:40 - Conferencia]  Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial
+w04.jpg   [dia 25 - 12:00 - Conferencia]  Machine Learning: aplicaciones en la salud
+w05.jpg   [dia 25 - 12:50 - Conferencia]  La transición hacia el diagnóstico Médico Aumentado por IA
+w06.jpg   [dia 25 - 13:40 - Conferencia]  Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva
+j01.jpg   [dia 26 - 07:00 - Taller]  Conociendo BigQuery y SQL en la nube
+j02.jpg   [dia 26 - 08:00 - Taller]  Ingeniería de Prompts y LLMs: Integración de Modelos de Lenguaje Avanzados en Aplicaciones con Python I
+j03.jpg   [dia 26 - 09:00 - Magistral]  Construyendo tu ventaja desde cero
+j04.jpg   [dia 26 - 08:00 - Taller]  De los Datos a la Predicción: Construcción de Modelos de Machine Learning con Scikit-Learn I
+j05.jpg   [dia 26 - 11:00 - Taller]  Ingeniería de Prompts y LLMs: Integración de Modelos de Lenguaje Avanzados en Aplicaciones con Python II
+j06.jpg   [dia 26 - 11:00 - Taller]  De los Datos a la Predicción: Construcción de Modelos de Machine Learning con Scikit-Learn II
+j07.jpg   [dia 26 - 13:00 - Taller]  Pensamiento Computacional Práctico: Decisiones, Bucles y Modularidad
+j08.jpg   [dia 26 - 13:00 - Taller]  Del Concepto al Prototipo: Diseño UI/UX Ágil con Inteligencia Artificial
+j09.jpg   [dia 26 - 14:00 - Taller]  Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids
+v01.jpg   [dia 27 - 09:00 - Magistral]  Si todo está saliendo bien, algo estás haciendo mal
+v02.jpg   [dia 27 - 09:00 - Demostración]  6.ª Demostración de Proyectos Integradores 2026
+v03.jpg   [dia 27 - 10:30 - Magistral]  Conferencia magistral (título no especificado en el programa)
+v04.jpg   [dia 27 - 11:00 - Magistral]  ¿IA-tú sabes?
+v05.jpg   [dia 27 - 11:30 - Magistral]  Copilotos en el Aula: Código, Algoritmos y el Futuro de la Educación con IA
+v06.jpg   [dia 27 - 12:45 - Magistral]  ¿De qué escuela vienes?
+v07.jpg   [dia 27 - 13:30 - Magistral]  Del Código al Dato: Construyendo la Tecnología del Futuro
+v08.jpg   [dia 27 - 14:15 - Magistral]  Más Allá del Producto: Personas, Procesos e Innovación
+v09.jpg   [dia 27 - 15:00 - Magistral]  Ecosistemas Digitales

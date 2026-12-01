@@ -1,0 +1,40 @@
+FOTOS DE LA LINEA DE TIEMPO - NEXT 2026
+=======================================
+
+Esta carpeta es para las fotografias de cada actividad.
+Debe quedar junto al archivo:
+  Linea_de_Tiempo_NEXT_2026_Interactiva.html
+
+COMO AGREGAR UNA FOTO POR ARCHIVO
+---------------------------------
+1. Copia tu imagen aqui dentro.
+2. Renombrala con el ID de la actividad. Ejemplos:
+      m01.jpg   -> Conferencia del 23 de nov, 09:00
+      t03.jpg   -> Taller de GitHub del 24 de nov
+      j08.jpg   -> Taller de UI/UX del 26 de nov
+3. Abre (o recarga) el HTML. La foto aparece sola en la tarjeta.
+
+Nombres permitidos: m01, m02, ..., m08, t01..t11, w01..w06,
+j01..j09, v01..v09. La lista completa con titulos esta en
+ACTIVIDADES.txt.
+
+Formatos: .jpg (recomendado), .png, .jpeg, .webp
+Se recomienda que pesen menos de 1 MB y midan 1400 px de ancho
+como maximo.
+
+COMO AGREGAR UNA FOTO DESDE LA PAGINA (sin usar esta carpeta)
+-------------------------------------------------------------
+En cada tarjeta hay un icono de camara (junto al lapiz).
+Al pulsarlo eliges la imagen desde tu equipo; la pagina la
+reduce, la guarda en el navegador y la incluye en la vista,
+la impresion y en "Guardar datos" (respaldo JSON).
+
+Notas:
+- Las fotos agregadas desde la pagina viven en el navegador
+  donde las agregaste (localStorage). Si abres el HTML en otra
+  computadora o borras los datos del navegador, se pierden;
+  usa "Guardar datos" para respaldarlas.
+- Las fotos de esta carpeta no se guardan en el navegador:
+  se leen del disco cada vez que abres el HTML.
+- Si una actividad no tiene foto, no se muestra ningun
+  recuadro vacio.
