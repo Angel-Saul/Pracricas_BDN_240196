@@ -13,3 +13,11 @@ Periodo:Septiembre - Diciembre 2026
 |4.|Examen Práctico Instalación de Postgre y MySQL en un VPS| Instalar, Configurar, Desplegar y Simular datos en los Servicios de Bases de Datos Relacionales Remotas|100 | 🟢concluida |
 
 
+## Diccionario de Datos:
+https://angel-saul.github.io/Pracricas_BDN_240196/diccionario.html
+
+## Modelo Relacional 
+https://angel-saul.github.io/Pracricas_BDN_240196/Practica03/actualizar-modelo-relacional/salidas/240196_20.11.26-20261201-103256/modelo-relacional.html
+
+## Linea del tiempo 
+https://angel-saul.github.io/Pracricas_BDN_240196/Linea_Tiempo/Linea_de_Tiempo_NEXT_2026_Interactiva.html
