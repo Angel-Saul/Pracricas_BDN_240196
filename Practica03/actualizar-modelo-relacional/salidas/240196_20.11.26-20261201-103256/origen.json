@@ -1,0 +1,9 @@
+{
+  "archivo": "240196_20.11.26.sql",
+  "sha256": "74e80af17e655d8454e8b5de913fe1bf6f2ce8b1fa0ba1c49446c9d98c590d7e",
+  "tablas": 27,
+  "columnasFisicas": 213,
+  "clavesForaneas": 30,
+  "triggers": 78,
+  "advertencias": []
+}
